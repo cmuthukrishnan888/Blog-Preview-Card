@@ -1,0 +1,110 @@
+@font-face {
+    font-family:"Figtree" ;
+    src: url('./assets/fonts/static/Figtree-ExtraBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family:"Figtree Medium" ;
+    src: url('./assets/fonts/static/Figtree-Medium.ttf') format('truetype');
+}
+
+
+:root{
+    --primary-yellow:#f4d04e;
+    --gray-950:#111111;
+    --gray-500:#6b6b6b;
+    --White:#fff;
+    --primary-font:"Figtree";
+    --medium-font:"Figtree Medium";
+    --primary-font-size:24px;
+    --medium-font-size:16px;
+    --medium-font-size2:14px;
+    --primary-font-size2:14px;
+    --line-height:150%;  
+    --space-300: 24px;
+    --space-150: 12px;
+    --space-100: 8px;
+    --space-50: 4px;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: var(--primary-yellow);
+}
+
+.container{
+    background-color: var(--White);
+    width: 384px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: var(--space-300);
+    border-radius: var(--space-150);
+    border: 2px solid black;
+    box-shadow: 4px 4px 0px black;
+}
+
+main img{
+    border-radius: var(--space-100);
+    margin-bottom: var(--space-150);
+}
+
+p{
+    font-family: var(--medium-font);
+    font-size: var(--medium-font-size);
+    margin: var(--space-150);
+}
+
+h1{
+    font-family:var(--primary-font);
+    font-size: var(--primary-font-size);
+}
+
+main > strong{
+    background-color: var(--primary-yellow);
+    font-family: var(--primary-font);
+    font-size: var(--primary-font-size2);
+    padding: var(--space-50);
+    border-radius: var(--space-50);
+}
+
+h1+p{
+   line-height: var(--line-height);
+   font-family: var(--medium-font);
+   font-size: var(--medium-font-size);
+    color: var(--gray-500);
+}
+
+.author{
+    position: relative;
+    font-family: var(--primary-font);
+    font-size: var(--primary-font-size2);
+}
+
+.author strong{
+    position: absolute;
+    top: 20%;
+    margin-left: 12px;
+}
+
+.author img{
+    width: 32px;
+}
+
+h1:hover,h1:focus{
+    color: var(--primary-yellow);
+    cursor: pointer;
+}
+
+@media (max-width:325px){
+    .container, main > img{
+        width: 80%;
+    }
+
+}
